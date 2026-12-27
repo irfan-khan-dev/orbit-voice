@@ -1,0 +1,11 @@
+orbit-voice
+Copyright (c) 2026 Irfan Khan. Code: MIT (LICENSE).
+
+Made by others, under the Apache License 2.0 (LICENSE-APACHE), unchanged:
+
+voices/*.safetensors    from https://huggingface.co/gradium/phonon-voices by Gradium
+phonon/config.json, phonon/tokenizer.json, and the weights that get-model.sh downloads
+                        from https://huggingface.co/gradium/phonon-31m-en by Gradium
+
+Phonon builds on Pocket TTS and the Mimi codec by Kyutai.
+The engine is the crate ptts by Gradium (MIT or Apache-2.0), https://github.com/gradium-ai/xn-ptts

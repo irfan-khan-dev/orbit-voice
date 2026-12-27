@@ -1,0 +1,7 @@
+/target
+/model
+*.wav
+*.jks
+*.keystore
+*.pem
+.env*
